@@ -1,11 +1,11 @@
 name: astrbot_plugin_bazi_paipan
 display_name: 八字四柱排盘算命引擎
 logo: logo.png
-desc: 四柱排盘、真太阳时校准、十神神煞与岁运、康熙笔画三才五格、择吉选日、时辰核对、双人及家庭三代合盘、梅花易数与个人命盘记忆。内置玄枢解读规则，无需专用人格。交流QQ群：1098066657
-short_desc: 基于 lunar_python 的八字、姓名、择吉、合盘与起卦工具，内置玄枢解读规则。
+desc: 基于程序计算的四柱排盘、真太阳时参考校正、姓名笔画、择日筛选、时辰候选比较、双人及家庭合盘、梅花易数与范围隔离的命盘记忆工具。结果仅作传统文化参考。交流QQ群：1098066657
+short_desc: 基于 lunar_python 的四柱、姓名、择日、合盘与起卦工具，提供可复算数据和使用边界说明。
 category: utility
 tags: [八字, 四柱, 排盘, 姓名学, 择吉, 合盘, 梅花易数, 函数调用]
-version: 2.0.0
+version: 2.0.1
 author: 黎漫漫
 repo: https://github.com/yu5266166/astrbot_plugin_bazi_paipan
 support_platforms:
