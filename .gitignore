@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+.env*
+*.zip
+*.db*
+*.sqlite*
+libs/
+.ruff_cache/
+.pytest_cache/
+user_bazi_archive*.json
+kangxi_strokes.json
+data/
+config/
+*.bak
