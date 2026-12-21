@@ -650,6 +650,9 @@ class BaziPaipanPlugin(Star):
     @filter.command("清除命盘")
     async def clear_saved_bazi(self, event: AstrMessageEvent):
         """清除当前平台、群聊范围和发送者对应的命盘记录。"""
+        if not self.config.get("enable_archive", True):
+            yield event.plain_result("命盘记忆已关闭，未读取或清除档案。如需清除，请联系管理员。")
+            return
         try:
             await asyncio.to_thread(self._delete_archive, event)
             text = "已清除当前平台、群聊范围和发送者对应的命盘记录（如有）。"

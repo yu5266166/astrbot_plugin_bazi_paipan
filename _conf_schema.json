@@ -1,5 +1,5 @@
 {
-  "enable_archive":{"description":"自动记住本人命盘","type":"bool","default":true,"hint":"按平台实例、群与本人隔离。关闭后停止持久读写；本人可发送 /清除命盘 删除当前范围的记录。"},
+  "enable_archive":{"description":"自动记住本人命盘","type":"bool","default":true,"hint":"按平台实例、群与本人隔离。开启时可发送 /清除命盘 删除当前范围的本人记录。关闭后不读写档案，已有记录保留。"},
   "default_city":{"description":"默认出生城市","type":"string","default":"","hint":"留空按北京时间，城市经度为近似值。"},
   "sect_mode":{"description":"夜子时流派","type":"int","default":1,"options":[1,2],"hint":"1：23 点换日；2：零点换日。"},
   "solar_mode":{"description":"出生时刻校准","type":"string","default":"真太阳时","options":["真太阳时","平太阳时","北京时间"],"hint":"真太阳时加入均时差；平太阳时只做经度修正。"},
